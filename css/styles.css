@@ -735,17 +735,17 @@ nav.main .cta { margin-left: 10px }
   .team-showcase { flex-direction: row; gap: 108px }
 }
 
-/* Grilla de fotos: 6 fotos en una grilla de 5 col × 6 filas, con las filas
-   alternando su desplazamiento (izq, centro-der, izq) para el efecto escalonado */
+/* Grilla de fotos: 7 fotos en una grilla de 5 col × 8 filas, con las filas
+   alternando su desplazamiento (izq, centro-der, izq, centro) para el efecto escalonado */
 .team-photos {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  grid-template-rows: repeat(6, 1fr);
+  grid-template-rows: repeat(8, 1fr);
   gap: 8px;
   flex: none;
   width: 100%;
   max-width: 420px;
-  aspect-ratio: 5 / 6;
+  aspect-ratio: 5 / 8;
 }
 
 @media(min-width:640px) { .team-photos { max-width: 540px; gap: 12px } }
@@ -757,6 +757,7 @@ nav.main .cta { margin-left: 10px }
 .team-photo-4 { grid-column: 4 / 6; grid-row: 3 / 5 }
 .team-photo-5 { grid-column: 1 / 3; grid-row: 5 / 7 }
 .team-photo-6 { grid-column: 3 / 5; grid-row: 5 / 7 }
+.team-photo-7 { grid-column: 2 / 4; grid-row: 7 / 9 }
 
 .team-photo {
   width: 100%; height: 100%;
@@ -880,13 +881,12 @@ nav.main .cta { margin-left: 10px }
   gap: 22px;
 }
 
-/* Cinco cartas: tres arriba y dos más anchas abajo, así no queda una suelta */
+/* Seis cartas: dos filas de tres */
 .spec-grid > .spec-card { grid-column: span 2 }
-.spec-grid > .spec-card:nth-child(n+4) { grid-column: span 3 }
 
 @media(max-width:1023px) {
   .spec-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-  .spec-grid > .spec-card, .spec-grid > .spec-card:nth-child(n+4) { grid-column: auto }
+  .spec-grid > .spec-card { grid-column: auto }
   .spec-grid > .spec-card:last-child:nth-child(odd) { grid-column: 1 / -1 }
 }
 

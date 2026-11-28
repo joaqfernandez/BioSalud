@@ -110,7 +110,8 @@
           "https://schema.org/Gynecologic",
           "https://schema.org/Pediatric",
           "https://schema.org/PrimaryCare",
-          "https://schema.org/DietNutrition"
+          "https://schema.org/DietNutrition",
+          "https://schema.org/Podiatric"
         ],
         "knowsAbout": [
           "Oncología mamaria",
@@ -122,7 +123,8 @@
           "Neonatología",
           "Clínica médica",
           "Nutrición clínico-metabólica",
-          "Diabetes"
+          "Diabetes",
+          "Podología"
         ],
         "areaServed": [
           { "@type": "City", "name": "Godoy Cruz" },
@@ -137,7 +139,8 @@
           { "@id": "https://bios-salud.com/#elaskar" },
           { "@id": "https://bios-salud.com/#tinto" },
           { "@id": "https://bios-salud.com/#bomparola" },
-          { "@id": "https://bios-salud.com/#soria" }
+          { "@id": "https://bios-salud.com/#soria" },
+          { "@id": "https://bios-salud.com/#calderon" }
         ],
         "containsPlace": { "@id": "https://bios-salud.com/#espacio-bios" }
       },
@@ -234,6 +237,21 @@
         },
         "telephone": "+54 9 261 305-5450",
         "worksFor": { "@id": "https://bios-salud.com/#clinica" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bios-salud.com/#calderon",
+        "name": "Lorena Calderón",
+        "jobTitle": "Podóloga",
+        "description": "Podología clínica, deportiva y pediátrica.",
+        "knowsAbout": ["Podología clínica", "Podología deportiva", "Podología pediátrica"],
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Matrícula Provincial (M.P.)",
+          "value": "4051"
+        },
+        "telephone": "+54 9 261 662-5954",
+        "worksFor": { "@id": "https://bios-salud.com/#clinica" }
       }
     ]
   }
@@ -241,7 +259,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=10">
+  <link rel="stylesheet" href="css/styles.css?v=12">
 </head>
 
 <body>
@@ -463,6 +481,9 @@
             <div class="team-photo team-photo-6" data-member="6">
               <span class="team-initials" aria-hidden="true">AC</span>
             </div>
+            <div class="team-photo team-photo-7" data-member="7">
+              <span class="team-initials" aria-hidden="true">LC</span>
+            </div>
           </div>
           <div class="team-list">
             <div class="team-row" data-member="1">
@@ -567,6 +588,23 @@
               </div>
               <p class="role">Coach Hormonal</p>
             </div>
+            <div class="team-row" data-member="7">
+              <div class="row-head">
+                <span class="pill"></span>
+                <span class="name">Lorena Calderón</span>
+                <span class="row-social">
+                  <a href="https://wa.me/5492616625954?text=Hola%20Lorena.%20Quisiera%20pedir%20un%20turno." target="_blank" rel="noopener"
+                    aria-label="Pedir turno con Lorena Calderón por WhatsApp">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path
+                        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                  </a>
+                </span>
+              </div>
+              <p class="role">Podología clínica - Deportiva - Pediátrica · M.P. 4051</p>
+            </div>
           </div>
         </div>
       </div>
@@ -625,7 +663,7 @@
           <li class="spec-card reveal">
             <img width="900" height="1440" src="img/nutricion-900.jpg"
               srcset="img/nutricion-500.jpg 500w, img/nutricion-900.jpg 900w"
-              sizes="(min-width: 1024px) 560px, (min-width: 601px) 50vw, 100vw"
+              sizes="(min-width: 1024px) 370px, (min-width: 601px) 50vw, 100vw"
               alt="Frutas, cinta métrica y un medidor de glucosa, consulta de nutrición y diabetes en Godoy Cruz, Mendoza"
               loading="lazy" decoding="async" style="object-position:50% 30%">
             <div class="spec-body">
@@ -637,13 +675,27 @@
           </li>
           <li class="spec-card reveal" data-d="1">
             <img width="900" height="1440" src="img/coaching-900.jpg"
-              srcset="img/coaching-500.jpg 500w, img/coaching-900.jpg 900w" sizes="(min-width: 1024px) 560px, 100vw"
+              srcset="img/coaching-500.jpg 500w, img/coaching-900.jpg 900w"
+              sizes="(min-width: 1024px) 370px, (min-width: 601px) 50vw, 100vw"
               alt="Dos personas tomadas de la mano en una sesión de acompañamiento, coaching para adultos desde los 40 en Mendoza"
               loading="lazy" decoding="async" style="object-position:50% 40%">
             <div class="spec-body">
               <p class="spec-note">Hombres y mujeres desde los 40</p>
               <h3>Coaching</h3>
               <p class="spec-desc">Encuentros para ordenar ideas y decidir cómo seguir en una etapa de cambio.</p>
+            </div>
+          </li>
+          <li class="spec-card reveal" data-d="2">
+            <img width="900" height="1350" src="img/podologia-900.jpg"
+              srcset="img/podologia-500.jpg 500w, img/podologia-900.jpg 900w"
+              sizes="(min-width: 1024px) 370px, (min-width: 601px) 50vw, 100vw"
+              alt="Manos de una podóloga examinando la planta de un pie, consulta de podología en Godoy Cruz, Mendoza"
+              loading="lazy" decoding="async" style="object-position:50% 35%">
+            <div class="spec-body">
+              <p class="spec-note">Clínica, deportiva y pediátrica</p>
+              <h3>Podología</h3>
+              <p class="spec-desc">Cuidamos tus pies en cada etapa: controles, tratamientos y seguimiento, también para
+                deportistas y para los más chicos.</p>
             </div>
           </li>
         </ul>
@@ -873,6 +925,8 @@
                   médica</button>
                 <button type="button" class="book-filter" data-filter="nutricion"
                   aria-pressed="false">Nutrición</button>
+                <button type="button" class="book-filter" data-filter="podologia"
+                  aria-pressed="false">Podología</button>
               </div>
               <p class="sr-only" id="bookStatus" aria-live="polite"></p>
             </div>
@@ -984,6 +1038,29 @@
                   href="https://wa.me/5492613055450?text=Hola%20Lic.%20Soria.%20Quisiera%20pedir%20un%20turno."
                   target="_blank" rel="noopener"
                   aria-label="Pedir turno con Lic. Natalia Soria por WhatsApp (se abre en una pestaña nueva)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  Pedir turno
+                </a>
+              </li>
+              <li class="book-row" data-esp="podologia">
+                <span class="book-ph book-ini" aria-hidden="true">LC</span>
+                <div class="book-who">
+                  <p class="book-name">Lorena Calderón</p>
+                  <p class="book-esp">Podología clínica, deportiva y pediátrica · M.P. 4051</p>
+                  <p class="book-num"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path
+                        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg><span>WhatsApp <span class="book-tel">261 662-5954</span></span></p>
+                </div>
+                <a class="btn btn-primary book-wa"
+                  href="https://wa.me/5492616625954?text=Hola%20Lorena.%20Quisiera%20pedir%20un%20turno."
+                  target="_blank" rel="noopener"
+                  aria-label="Pedir turno con Lorena Calderón por WhatsApp (se abre en una pestaña nueva)">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
                     <path
